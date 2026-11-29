@@ -52,7 +52,7 @@ export const ContactPageTemplate = ({
               <p style={{ color: 'var(--tq-muted)' }}>
                 Reach out to schedule a live walkthrough of PCI DSS v4.0.1 ROCs
                 and Standalone SAQs, discuss Pay-as-you-go pricing details and
-                custom package deals, or ask about 13-standard expansion on
+                custom package deals, or ask about 14-standard expansion on
                 Turbo Assessment.
               </p>
 
