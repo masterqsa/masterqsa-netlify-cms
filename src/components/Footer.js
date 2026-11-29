@@ -80,7 +80,7 @@ const Footer = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Turbo Assessment Pro (13 Standards) ↗
+                  Turbo Assessment Pro (14 Standards) ↗
                 </a>
               </li>
               <li>

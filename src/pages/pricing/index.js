@@ -131,7 +131,7 @@ export default function PricingIndexPage() {
                   cloud, plus dedicated onboarding assistance
                 </CheckItem>
                 <CheckItem>
-                  Seamless expansion to 13 compliance standards via{' '}
+                  Seamless expansion to 14 compliance standards via{' '}
                   <a
                     href="https://www.turboassessment.com/standards"
                     target="_blank"

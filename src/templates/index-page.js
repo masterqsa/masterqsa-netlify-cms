@@ -95,6 +95,7 @@ const TURBO_ASSESSMENT_STANDARDS = [
   'NYDFS Part 500',
   'GDPR',
   'EU AI Act',
+  'NIST AI RMF 1.0',
 ]
 
 function resolveModernFeatureVisual(feature) {
@@ -186,7 +187,7 @@ export const IndexPageTemplate = ({
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Part of the 13-standard Turbo Assessment platform ↗
+                Part of the 14-standard Turbo Assessment platform ↗
               </a>
             </div>
             <div className="tq-pci-trust">
@@ -637,7 +638,7 @@ export const IndexPageTemplate = ({
                 workspace. When your clients need multi-framework coverage, extend
                 into{' '}
                 <strong style={{ color: '#ffffff' }}>Turbo Assessment Pro</strong>{' '}
-                — covering 13 compliance standards with shared Client Scope and
+                — covering 14 compliance standards with shared Client Scope and
                 evidence reuse.
               </p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
@@ -655,7 +656,7 @@ export const IndexPageTemplate = ({
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Browse All 13 Standards ↗
+                  Browse All 14 Standards ↗
                 </a>
               </div>
             </div>

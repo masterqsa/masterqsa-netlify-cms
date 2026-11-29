@@ -250,7 +250,7 @@ export const ProductsPageTemplate = ({
                 Looking for ISO 27001, SOC 2, CMMC, FedRAMP, HIPAA, or NIST CSF?
               </h2>
               <p style={{ margin: 0, color: 'var(--tq-muted)' }}>
-                Explore <strong>Turbo Assessment Pro</strong> — our 13-standard
+                Explore <strong>Turbo Assessment Pro</strong> — our 14-standard
                 platform hosted in your own AWS or Azure cloud with the same
                 data-sovereign architecture as TurboQSA.
               </p>
@@ -261,7 +261,7 @@ export const ProductsPageTemplate = ({
               target="_blank"
               rel="noopener noreferrer"
             >
-              Explore 13 Standards at Turbo Assessment ↗
+              Explore 14 Standards at Turbo Assessment ↗
             </a>
           </div>
 
